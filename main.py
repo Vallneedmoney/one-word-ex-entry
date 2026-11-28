@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """One Word From Your Ex — writes exactly one word to /output/entry.txt.
 
-The word is "Practice": the word an ex would use to describe you. You were
-never the real thing, just the rehearsal before it.
+The word is "Fluke": the word an ex would use to describe you. The whole relationship was a lucky accident — nothing about it was ever real or meant to last.
 """
 
 import os
 
-WORD = "Practice"
+WORD = "Fluke"
 
 
 def main() -> None:
